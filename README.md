@@ -11,7 +11,7 @@ The dashboard allows users to explore operational performance through interactiv
 [Overview Dashboard](assets/01-overview-dashboard.png)
 
 ### 2. Drivers Overview
-[Drivers Dashboard](assets/02-drivers-overview.png)
+[Drivers Dashboard](assets/02drivers-overview.png)
 
 ### 3. Hubs Overview
 [Hubs Dashboard](assets/03-hubs-overview.png)
