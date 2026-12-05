@@ -8,16 +8,16 @@ The dashboard allows users to explore operational performance through interactiv
 ## Dashboard Preview
 
 ### 1. Overview
-[View Screenshot](assets/01-overview-dashboard.png)
+[Overview Dashboard](assets/01-overview-dashboard.png)
 
 ### 2. Drivers Overview
-[View Screenshot](assets/02-drivers-overview.png)
+[Drivers Dashboard](assets/02-drivers-overview.png)
 
 ### 3. Hubs Overview
-[View Screenshot](assets/03-hubs-overview.png)
+[Hubs Dashboard](assets/03-hubs-overview.png)
 
 ### 4. Vehicles Overview
-[View Screenshot](assets/04-vehicles-overview.png)
+[Vehicles Dashboard](assets/04-vehicles-overview.png)
 
 ## Dashboard Pages
 
